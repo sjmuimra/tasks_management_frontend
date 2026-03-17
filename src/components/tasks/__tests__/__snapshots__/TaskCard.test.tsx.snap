@@ -1,0 +1,243 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TaskCard > matches snapshot for a basic todo task 1`] = `
+<div>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root css-1sfbcn9-MuiPaper-root-MuiCard-root"
+    style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+  >
+    <div
+      class="MuiCardContent-root css-1vfyqek-MuiCardContent-root"
+    >
+      <div
+        class="MuiBox-root css-2djo2m"
+      >
+        <div
+          class="MuiBox-root css-1fjtzvx"
+        >
+          <p
+            class="MuiTypography-root MuiTypography-body1 MuiTypography-noWrap css-slgjlw-MuiTypography-root"
+          >
+            Fix login bug
+          </p>
+          <p
+            class="MuiTypography-root MuiTypography-body2 css-1oxoatu-MuiTypography-root"
+          >
+            The login page crashes on mobile
+          </p>
+          <div
+            class="MuiBox-root css-axw7ok"
+          >
+            <div
+              class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorDefault MuiChip-filledDefault css-7y259m-MuiChip-root"
+            >
+              <span
+                class="MuiChip-label MuiChip-labelSmall css-eccknh-MuiChip-label"
+              >
+                To Do
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TaskCard > matches snapshot for a done task 1`] = `
+<div>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root css-1sfbcn9-MuiPaper-root-MuiCard-root"
+    style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+  >
+    <div
+      class="MuiCardContent-root css-1vfyqek-MuiCardContent-root"
+    >
+      <div
+        class="MuiBox-root css-2djo2m"
+      >
+        <div
+          class="MuiBox-root css-1fjtzvx"
+        >
+          <p
+            class="MuiTypography-root MuiTypography-body1 MuiTypography-noWrap css-6i74ov-MuiTypography-root"
+          >
+            Fix login bug
+          </p>
+          <p
+            class="MuiTypography-root MuiTypography-body2 css-1oxoatu-MuiTypography-root"
+          >
+            The login page crashes on mobile
+          </p>
+          <div
+            class="MuiBox-root css-axw7ok"
+          >
+            <div
+              class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorDefault MuiChip-filledDefault css-1ud1zux-MuiChip-root"
+            >
+              <span
+                class="MuiChip-label MuiChip-labelSmall css-eccknh-MuiChip-label"
+              >
+                Done
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TaskCard > matches snapshot for an overdue task 1`] = `
+<div>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root css-1jt0upl-MuiPaper-root-MuiCard-root"
+    style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+  >
+    <div
+      class="MuiCardContent-root css-1vfyqek-MuiCardContent-root"
+    >
+      <div
+        class="MuiBox-root css-2djo2m"
+      >
+        <div
+          class="MuiBox-root css-1fjtzvx"
+        >
+          <p
+            class="MuiTypography-root MuiTypography-body1 MuiTypography-noWrap css-slgjlw-MuiTypography-root"
+          >
+            Fix login bug
+          </p>
+          <p
+            class="MuiTypography-root MuiTypography-body2 css-1oxoatu-MuiTypography-root"
+          >
+            The login page crashes on mobile
+          </p>
+          <div
+            class="MuiBox-root css-axw7ok"
+          >
+            <div
+              class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorDefault MuiChip-filledDefault css-7y259m-MuiChip-root"
+            >
+              <span
+                class="MuiChip-label MuiChip-labelSmall css-eccknh-MuiChip-label"
+              >
+                To Do
+              </span>
+            </div>
+            <div
+              class="MuiBox-root css-1ru4002"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-qf5xn0-MuiSvgIcon-root"
+                data-testid="CalendarTodayOutlinedIcon"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m0 18H4V10h16zm0-13H4V5h16z"
+                />
+              </svg>
+              <span
+                class="MuiTypography-root MuiTypography-caption css-oz0gi6-MuiTypography-root"
+              >
+                Jan 1, 2020
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TaskCard > matches snapshot with edit and delete buttons 1`] = `
+<div>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root css-1sfbcn9-MuiPaper-root-MuiCard-root"
+    style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+  >
+    <div
+      class="MuiCardContent-root css-1vfyqek-MuiCardContent-root"
+    >
+      <div
+        class="MuiBox-root css-2djo2m"
+      >
+        <div
+          class="MuiBox-root css-1fjtzvx"
+        >
+          <p
+            class="MuiTypography-root MuiTypography-body1 MuiTypography-noWrap css-slgjlw-MuiTypography-root"
+          >
+            Fix login bug
+          </p>
+          <p
+            class="MuiTypography-root MuiTypography-body2 css-1oxoatu-MuiTypography-root"
+          >
+            The login page crashes on mobile
+          </p>
+          <div
+            class="MuiBox-root css-axw7ok"
+          >
+            <div
+              class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorDefault MuiChip-filledDefault css-7y259m-MuiChip-root"
+            >
+              <span
+                class="MuiChip-label MuiChip-labelSmall css-eccknh-MuiChip-label"
+              >
+                To Do
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="MuiBox-root css-1utx3w7"
+        >
+          <button
+            aria-label="Edit"
+            class="MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeSmall css-1374xo4-MuiButtonBase-root-MuiIconButton-root"
+            data-mui-internal-clone-element="true"
+            tabindex="0"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="MuiSvgIcon-root MuiSvgIcon-fontSizeSmall css-120dh41-MuiSvgIcon-root"
+              data-testid="EditOutlinedIcon"
+              focusable="false"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="m14.06 9.02.92.92L5.92 19H5v-.92zM17.66 3c-.25 0-.51.1-.7.29l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.2-.2-.45-.29-.71-.29m-3.6 3.19L3 17.25V21h3.75L17.81 9.94z"
+              />
+            </svg>
+          </button>
+          <button
+            aria-label="Delete"
+            class="MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeSmall css-kbfv8c-MuiButtonBase-root-MuiIconButton-root"
+            data-mui-internal-clone-element="true"
+            tabindex="0"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="MuiSvgIcon-root MuiSvgIcon-fontSizeSmall css-120dh41-MuiSvgIcon-root"
+              data-testid="DeleteOutlineIcon"
+              focusable="false"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6zM8 9h8v10H8zm7.5-5-1-1h-5l-1 1H5v2h14V4z"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

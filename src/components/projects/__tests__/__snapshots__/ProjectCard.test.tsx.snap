@@ -1,0 +1,200 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ProjectCard > matches snapshot with all props 1`] = `
+<div>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root css-qa4tkv-MuiPaper-root-MuiCard-root"
+    style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+  >
+    <div
+      class="MuiCardContent-root css-puupk7-MuiCardContent-root"
+    >
+      <div
+        class="MuiBox-root css-1f5e1yp"
+      >
+        <div
+          class="MuiBox-root css-1fjtzvx"
+        >
+          <p
+            class="MuiTypography-root MuiTypography-body1 MuiTypography-noWrap css-j9u4ju-MuiTypography-root"
+          >
+            Frontend App
+          </p>
+          <p
+            class="MuiTypography-root MuiTypography-body2 css-1oxoatu-MuiTypography-root"
+          >
+            The React frontend project
+          </p>
+          <div
+            class="MuiBox-root css-171onha"
+          >
+            <svg
+              aria-hidden="true"
+              class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-eam70w-MuiSvgIcon-root"
+              data-testid="CheckBoxOutlinedIcon"
+              focusable="false"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m0 16H5V5h14zM17.99 9l-1.41-1.42-6.59 6.59-2.58-2.57-1.42 1.41 4 3.99z"
+              />
+            </svg>
+            <span
+              class="MuiTypography-root MuiTypography-caption css-leru9p-MuiTypography-root"
+            >
+              5
+               
+              tasks
+            </span>
+          </div>
+        </div>
+        <div
+          class="MuiBox-root css-1utx3w7"
+        >
+          <button
+            aria-label="Edit"
+            class="MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeSmall css-1374xo4-MuiButtonBase-root-MuiIconButton-root"
+            data-mui-internal-clone-element="true"
+            tabindex="0"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="MuiSvgIcon-root MuiSvgIcon-fontSizeSmall css-120dh41-MuiSvgIcon-root"
+              data-testid="EditOutlinedIcon"
+              focusable="false"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="m14.06 9.02.92.92L5.92 19H5v-.92zM17.66 3c-.25 0-.51.1-.7.29l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.2-.2-.45-.29-.71-.29m-3.6 3.19L3 17.25V21h3.75L17.81 9.94z"
+              />
+            </svg>
+          </button>
+          <button
+            aria-label="Delete"
+            class="MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeSmall css-kbfv8c-MuiButtonBase-root-MuiIconButton-root"
+            data-mui-internal-clone-element="true"
+            tabindex="0"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="MuiSvgIcon-root MuiSvgIcon-fontSizeSmall css-120dh41-MuiSvgIcon-root"
+              data-testid="DeleteOutlineIcon"
+              focusable="false"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6zM8 9h8v10H8zm7.5-5-1-1h-5l-1 1H5v2h14V4z"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`ProjectCard > matches snapshot with no description 1`] = `
+<div>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root css-t2r5vb-MuiPaper-root-MuiCard-root"
+    style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+  >
+    <div
+      class="MuiCardContent-root css-puupk7-MuiCardContent-root"
+    >
+      <div
+        class="MuiBox-root css-1f5e1yp"
+      >
+        <div
+          class="MuiBox-root css-1fjtzvx"
+        >
+          <p
+            class="MuiTypography-root MuiTypography-body1 MuiTypography-noWrap css-j9u4ju-MuiTypography-root"
+          >
+            Frontend App
+          </p>
+          <div
+            class="MuiBox-root css-171onha"
+          >
+            <svg
+              aria-hidden="true"
+              class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-eam70w-MuiSvgIcon-root"
+              data-testid="CheckBoxOutlinedIcon"
+              focusable="false"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m0 16H5V5h14zM17.99 9l-1.41-1.42-6.59 6.59-2.58-2.57-1.42 1.41 4 3.99z"
+              />
+            </svg>
+            <span
+              class="MuiTypography-root MuiTypography-caption css-leru9p-MuiTypography-root"
+            >
+              5
+               
+              tasks
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`ProjectCard > matches snapshot without action buttons 1`] = `
+<div>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root css-t2r5vb-MuiPaper-root-MuiCard-root"
+    style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+  >
+    <div
+      class="MuiCardContent-root css-puupk7-MuiCardContent-root"
+    >
+      <div
+        class="MuiBox-root css-1f5e1yp"
+      >
+        <div
+          class="MuiBox-root css-1fjtzvx"
+        >
+          <p
+            class="MuiTypography-root MuiTypography-body1 MuiTypography-noWrap css-j9u4ju-MuiTypography-root"
+          >
+            Frontend App
+          </p>
+          <p
+            class="MuiTypography-root MuiTypography-body2 css-1oxoatu-MuiTypography-root"
+          >
+            The React frontend project
+          </p>
+          <div
+            class="MuiBox-root css-171onha"
+          >
+            <svg
+              aria-hidden="true"
+              class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-eam70w-MuiSvgIcon-root"
+              data-testid="CheckBoxOutlinedIcon"
+              focusable="false"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m0 16H5V5h14zM17.99 9l-1.41-1.42-6.59 6.59-2.58-2.57-1.42 1.41 4 3.99z"
+              />
+            </svg>
+            <span
+              class="MuiTypography-root MuiTypography-caption css-leru9p-MuiTypography-root"
+            >
+              5
+               
+              tasks
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

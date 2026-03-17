@@ -1,0 +1,72 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PageHeader > matches snapshot with title and subtitle 1`] = `
+<div>
+  <div
+    class="MuiBox-root css-1vkau0m"
+  >
+    <div
+      class="MuiBox-root css-0"
+    >
+      <h4
+        class="MuiTypography-root MuiTypography-h4 css-hqiint-MuiTypography-root"
+      >
+        My Tasks
+      </h4>
+      <p
+        class="MuiTypography-root MuiTypography-body2 css-1vs7jnr-MuiTypography-root"
+      >
+        5 tasks total
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PageHeader > matches snapshot with title only 1`] = `
+<div>
+  <div
+    class="MuiBox-root css-1vkau0m"
+  >
+    <div
+      class="MuiBox-root css-0"
+    >
+      <h4
+        class="MuiTypography-root MuiTypography-h4 css-hqiint-MuiTypography-root"
+      >
+        My Tasks
+      </h4>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PageHeader > matches snapshot with title, subtitle, and action 1`] = `
+<div>
+  <div
+    class="MuiBox-root css-1vkau0m"
+  >
+    <div
+      class="MuiBox-root css-0"
+    >
+      <h4
+        class="MuiTypography-root MuiTypography-h4 css-hqiint-MuiTypography-root"
+      >
+        My Tasks
+      </h4>
+      <p
+        class="MuiTypography-root MuiTypography-body2 css-1vs7jnr-MuiTypography-root"
+      >
+        5 tasks total
+      </p>
+    </div>
+    <div
+      class="MuiBox-root css-0"
+    >
+      <button>
+        New Task
+      </button>
+    </div>
+  </div>
+</div>
+`;

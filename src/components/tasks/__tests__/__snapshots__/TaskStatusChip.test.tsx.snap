@@ -1,0 +1,43 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TaskStatusChip > matches snapshot for done status 1`] = `
+<div>
+  <div
+    class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorDefault MuiChip-filledDefault css-1ud1zux-MuiChip-root"
+  >
+    <span
+      class="MuiChip-label MuiChip-labelSmall css-eccknh-MuiChip-label"
+    >
+      Done
+    </span>
+  </div>
+</div>
+`;
+
+exports[`TaskStatusChip > matches snapshot for in_progress status 1`] = `
+<div>
+  <div
+    class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorDefault MuiChip-filledDefault css-no866j-MuiChip-root"
+  >
+    <span
+      class="MuiChip-label MuiChip-labelSmall css-eccknh-MuiChip-label"
+    >
+      In Progress
+    </span>
+  </div>
+</div>
+`;
+
+exports[`TaskStatusChip > matches snapshot for todo status 1`] = `
+<div>
+  <div
+    class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorDefault MuiChip-filledDefault css-7y259m-MuiChip-root"
+  >
+    <span
+      class="MuiChip-label MuiChip-labelSmall css-eccknh-MuiChip-label"
+    >
+      To Do
+    </span>
+  </div>
+</div>
+`;
